@@ -35,11 +35,9 @@ anomaly-detection/
 │   ├── ds_2026_case_study_sensor_t.csv
 │   └── ds_2026_case_study_usage_t.csv
 │
-├── notebooks/
-│   └── bevi_study_case.ipynb      # Original exploratory notebook
 │
 ├── src/
-│   └── bevi_anomaly_detection.py  # Production-ready analysis pipeline
+│   └── anomaly_detection.py  # Production-ready analysis pipeline
 │
 ├── dashboard/
 │   └── dashboard.py               # Streamlit monitoring dashboard
